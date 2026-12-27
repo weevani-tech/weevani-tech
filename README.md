@@ -1,3 +1,9 @@
+# weevani-tech
+
+![weevani-tech cover](cover.jpg)
+
+**by mrweev**
+
 - 👋 Hi, I’m @weevani-tech
 - 👀 I’m interested in ...ethical hacking   
 - 🌱 I’m currently learning ...bug bounty hunting
